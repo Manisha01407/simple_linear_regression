@@ -8,7 +8,7 @@
 The regression model is defined as:
 
 \[
-Y = \beta_0 + \beta_1X
+Y = **β₀** + **β₁**(X)
 \]
 
 Where:
